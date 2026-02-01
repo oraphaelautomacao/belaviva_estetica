@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfólio de Raphael Oliveira - Desenvolvedor Front-End especializado em interfaces modernas, responsivas e de alta performance."
+      content="Portfólio de Mariana Almeida - Profissional de estética dedicada a realçar a beleza natural com cuidado e técnica."
     />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/index.css" />
 
-    <title>Raphael Oliveira | Portfólio</title>
+    <title>BelaViva Estética | Mariana Almeida</title>
   </head>
 
   <body>
@@ -22,123 +22,204 @@
 
     <nav class="navegacao">
       <div class="nav-left">
-        <div class="logo">Raphael Oliveira</div>
+        <div class="logo">BelaViva Estética</div>
       </div>
       <div class="nav-center">
         <ul class="menu">
           <li><a href="#inicio" class="menu-link">Início</a></li>
-          <li><a href="#sobre" class="menu-link">Sobre</a></li>
-          <li><a href="#projetos" class="menu-link">Projetos</a></li>
-          <li><a href="#contato" class="menu-link">Contato</a></li>
+          <li><a href="#sobre" class="menu-link">Sobre Mim</a></li>
+          <li><a href="#servicos" class="menu-link">Meus Serviços</a></li>
+          <li><a href="#address" class="menu-link">Localização</a></li>
         </ul>
       </div>
 
       <div
         class="hamburguer"
-        onclick="document.querySelector('.menu').classList.toggle('ativo')"
       >
         <span></span><span></span><span></span>
       </div>
     </nav>
 
     <main id="inicio" class="cabecalho">
-      <img
-        src="./img/foto-perfil.jpg"
-        alt="Foto de Raphael Oliveira, desenvolvedor front-end"
-        class="foto-perfil"
-      />
-      <h1>Raphael Oliveira</h1>
-      <p class="cabecalho-sub">Desenvolvedor Front-End</p>
+      <div class="foto-perfil"></div>
+      <h1>BelaViva Estética</h1>
+      <p class="cabecalho-sub">
+        Cuidados que revelam o melhor da sua beleza natural.
+      </p>
+      <a href="#contato"
+        ><button class="btn-agendar" type="button">
+          AGENDE SEU HORÁRIO
+        </button></a
+      >
     </main>
 
     <section id="sobre">
       <h2 class="titulo">Sobre Mim</h2>
-      <div class="sobre-caixa">
+      <div class="sobre-caixa justificado">
         <p>
-          Sou desenvolvedor front-end apaixonado por criar interfaces modernas,
-          funcionais e responsivas. Trabalho com
-          <span>HTML, CSS, JavaScript e React</span>&nbsp; sempre buscando
-          melhorar a experiência do usuário e otimizar a performance das
-          aplicações.
+          Sou <strong>Mariana Almeida</strong>, esteticista e criadora da
+          <strong>BelaViva Estética</strong> — um espaço dedicado à beleza com
+          propósito e sensibilidade.<br /><br />
+          Atuo há mais de sete anos na área da estética, com foco em técnicas
+          personalizadas que valorizam a individualidade de cada cliente.
+          Acredito que o cuidado vai além da aparência — é também sobre
+          autoestima, confiança e bem-estar.<br /><br />
+          Cada atendimento é pensado para oferecer resultados naturais, sem
+          excessos e com atenção a cada detalhe. Aqui, o foco é você: sua pele,
+          seu tempo e seu conforto.<br /><br />
+          Se busca um atendimento acolhedor e profissional, será um prazer te
+          receber na BelaViva.
         </p>
       </div>
     </section>
 
-    <section id="projetos">
-      <h2 class="titulo">Meus Projetos</h2>
+    <section id="servicos">
+      <h2 class="titulo">Meus Serviços</h2>
       <div class="projetos-caixa">
         <a
-          href="https://oraphaelautomacao.github.io/catalogo-de-produtos"
-          target="_blank"
+          href="./services.html?categoria=Design de Sobrancelhas"
           class="projetos-card"
         >
           <img
-            src="./img/projeto-1.jpg"
-            alt="Catálogo de Produtos Online"
+            src="./img/designSobrancelhas/sobrancelhas.jpg"
+            alt="Design de Sobrancelhas"
             class="projetos-imagem"
           />
           <div class="projetos-texto-caixa">
-            <h3>Projeto 1 - Catálogo de Produtos Online</h3>
+            <h3>Design de Sobrancelhas</h3>
             <p>
-              Focado em revenda de peças e acessórios para celular (iPhone e
-              Android).
+              Sobrancelhas desenhadas com precisão e harmonia, respeitando o
+              formato do seu rosto. Técnicas que equilibram simetria, leveza e
+              naturalidade para realçar sua expressão.
             </p>
             <span
-              href="https://oraphaelautomacao.github.io/catalogo-de-produtos"
+              href="./services.html?categoria=Design de Sobrancelhas"
               class="botao-projeto"
-              target="_blank"
-              >Ver Projeto</span
+              >Ver Especialidades</span
+            >
+          </div>
+        </a>
+        <a href="./services.html?categoria=Beleza Labial" class="projetos-card">
+          <img
+            src="./img/belezaLabial/labios.jpg"
+            alt="Beleza Labial"
+            class="projetos-imagem"
+          />
+          <div class="projetos-texto-caixa">
+            <h3>Beleza Labial</h3>
+            <p>
+              Tratamentos que devolvem cor, hidratação e definição aos lábios.
+              Um realce suave e sofisticado, mantendo o aspecto natural e
+              saudável.
+            </p>
+            <span
+              href="./services.html?categoria=Beleza Labial"
+              class="botao-projeto"
+              >Ver Especialidades</span
             >
           </div>
         </a>
         <a
-          href="https://oraphaelautomacao.github.io/cafeteria"
-          target="_blank"
-          class="projetos-card">
+          href="./services.html?categoria=Extensão de Cílios"
+          class="projetos-card"
+        >
           <img
-            src="./img/projeto-2.jpg"
-            alt="Landing Page"
+            src="./img/extensaoCilios/cilios.jpg"
+            alt="Extensão de Cílios"
             class="projetos-imagem"
           />
           <div class="projetos-texto-caixa">
-            <h3>Projeto 2 - Landing Page Cafeteria</h3>
-            <p>Site de cafeteria com cardápio interativo, design clean e responsivo, destacando cafés especiais, avaliações de clientes e informações de contato.</p>
-            <span href="https://oraphaelautomacao.github.io/cafeteria" class="botao-projeto" target="_blank">Ver Projeto</span>
+            <h3>Extensão de Cílios</h3>
+            <p>
+              Extensões aplicadas fio a fio, com técnicas que valorizam o olhar
+              e mantêm a saúde dos cílios naturais. Opções de efeito leve ou
+              intenso, conforme seu estilo.
+            </p>
+            <span
+              href="./services.html?categoria=Extensão de Cílios"
+              class="botao-projeto"
+              >Ver Especialidades</span
+            >
           </div>
         </a>
         <a
-          href="#"
-          target="_blank"
-          class="projetos-card">
+          href="./services.html?categoria=Estética Facial"
+          class="projetos-card"
+        >
           <img
-            src="./img/projeto-3.jpg"
-            alt="Projeto em desenvolvimento"
+            src="./img/esteticaFacial/facial.jpg"
+            alt="Estética Facial"
             class="projetos-imagem"
           />
           <div class="projetos-texto-caixa">
-            <h3>Projeto 3</h3>
-            <p>Projeto em desenvolvimento...</p>
-            <span href="#" class="botao-projeto" target="_blank">Ver Projeto</span>
+            <h3>Estética Facial</h3>
+            <p>
+              Protocolos faciais exclusivos para limpeza, hidratação e
+              rejuvenescimento da pele. Cuidados personalizados que trazem
+              luminosidade, firmeza e frescor ao rosto.
+            </p>
+            <span
+              href="./services.html?categoria=Estética Facial"
+              class="botao-projeto"
+              >Ver Especialidades</span
+            >
           </div>
         </a>
       </div>
     </section>
 
+    <section id="address">
+      <h2 class="titulo">Nossos <span>Endereços</span></h2>
+      <div class="address">
+        <div class="map">
+          <h3>Big Ben - Londres, Reino Unido</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.680385259814!2d-0.1292388188361549!3d51.50073244890247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604c38c8cd1d9%3A0xb78f2474b9a45aa9!2sBig%20Ben!5e0!3m2!1spt-BR!2sbr!4v1762401182052!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="350"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <p>
+            London SW1A 0AA, Reino Unido
+          </p>
+        </div>
+        <div class="map">
+          <h3>Cristo Redentor - Rio de Janeiro, RJ</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.954274762315!2d-43.21306212544659!3d-22.951911039483896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997fd5984aa13f%3A0x9dc984d7019502de!2sCristo%20Redentor!5e0!3m2!1spt-BR!2sbr!4v1762401255457!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="350"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <p>
+            Parque Nacional da Tijuca - Alto da Boa Vista, Rio de Janeiro - RJ
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section id="contato">
-      <h2 class="titulo">Entre em Contato</h2>
+      <h2 class="titulo">Agende seu Horário</h2>
       <form id="formulario" class="contato-form" onsubmit="enviarWhats(event)">
-        <input id="nome" class="campo-form" placeholder="Seu nome" required />
-        <textarea
-          id="mensagem"
+        <input
+          id="nome"
           class="campo-form"
-          placeholder="Digite sua mensagem"
-          rows="6"
+          placeholder="Digite seu nome"
           required
-        ></textarea>
+        />
+        <textarea id="mensagem" class="campo-form" rows="6" required>
+Olá! Gostaria de agendar um horário — poderia me informar as opções e valores disponíveis?</textarea
+        >
         <button type="submit" class="botao-form">Enviar WhatsApp</button>
       </form>
     </section>
 
-    <script src="script.js"></script>
+    <script src="js/index.js"></script>
   </body>
 </html>
